@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAT 101 Full Notes - IPE Hub</title>
+<style>body{margin:0;background:#F6F7FB;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#111}.wrap{max-width:850px;margin:auto;padding:14px}header{background:#111827;color:#fff;padding:16px}header b{font-size:20px}.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 2px 10px rgba(0,0,0,.06)}h2{color:#4F46E5}h3{color:#111827;margin-top:20px}.box{background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;padding:12px}.box2{background:#EEF2FF;border-radius:12px;padding:12px}.box3{background:#DCFCE7;border-radius:12px;padding:12px}.btn{background:#111827;color:#fff;border:0;padding:12px;border-radius:10px;width:100%;font-weight:700;margin-top:10px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #E5E7EB;padding:8px;text-align:left}th{background:#F3F4F6}</style>
+</head><body><header><b>📚 MAT 101 - FULL NOTES</b><p style="color:#C7D2FE;font-size:13px">Elementary Mathematics I - 7 Chapters - Lecture + AI Master Note Merged</p></header>
+<div class="wrap">
+<div class="card"><b>How to use</b><p>Read one chapter, do the worked examples with pen, then go back to Hub and take quiz. If you fail, come back to that chapter only. Lecture is boss - if note and slide disagree, follow slide.</p></div>
+
+<div class="card"><h2>CHAPTER 1: Set Theory - FULL</h2>
+<h3>1.1 What is a Set?</h3>
+<p>Set = Collection of <b>well-defined, distinct</b> objects. Well-defined = everybody agree wetin enter. Distinct = no repeat, no duplicate. Order does NOT matter.</p>
+<p>Example: A = {2,4,6,8,10} - set of even numbers less than 12. {10,8,6,4,2} na same set. Order no matter.</p>
+<p>We write set with curly bracket { }. Element = one object inside set.</p>
+<h3>1.2 Roster vs Set-Builder</h3>
+<p><b>Roster / List Form:</b> List all elements. Example: {2,4,6,8}<br><b>Set-Builder Form:</b> Describe property. Example: {x ∈ N : x is even, x &lt; 10} = {2,4,6,8}</p>
+<div class="box"><b>TRAP:</b> {x : x &lt; 10} does NOT include 10. {x : x ≤ 12} DOES include 12. Exam dey set this trap every year. Always check &lt; vs ≤.</div>
+<p>More examples:<br>
+- {x : x is odd, x &lt; 7} = {1,3,5}<br>
+- {x : x is prime, x &lt; 10} = {2,3,5,7}<br>
+- {x ∈ Z : -2 ≤ x ≤ 2} = {-2,-1,0,1,2}</p>
+<h3>1.3 The Big Trap: ∈ vs ⊆</h3>
+<table><tr><th>Symbol</th><th>Meaning</th><th>Example</th></tr>
+<tr><td>∈</td><td>Element belongs to set. Element vs Set</td><td>2 ∈ {2,4,6} TRUE</td></tr>
+<tr><td>∉</td><td>Not belong</td><td>3 ∉ {2,4,6} TRUE</td></tr>
+<tr><td>⊆</td><td>Subset. Set vs Set. All elements of first dey inside second</td><td>{2} ⊆ {2,4,6} TRUE</td></tr>
+<tr><td>⊂</td><td>Proper Subset. Subset but NOT equal. Second must get extra</td><td>{2} ⊂ {2,4} TRUE, but {2,4} ⊂ {2,4} FALSE</td></tr></table>
+<div class="box2"><b>Why {2} ∈ A is FALSE:</b> If A = {2,4}, the elements na 2 and 4. {2} na a SET, no be element. So {2} cannot be ∈ A. But {2} ⊆ A is TRUE because every element of {2} (which is 2) dey inside A. This one na 100% exam question. Sabiam.</div>
+<h3>1.4 Special Sets</h3>
+<p><b>N</b> = Natural {1,2,3...} - Follow lecturer if e include 0. Some lecturer say N start from 0, some from 1. Follow your lecturer for exam.<br><b>Z</b> = Integer {...-2,-1,0,1,2...}<br><b>Q</b> = Rational = p/q, q≠0. Example 1/2, 0.333... = 1/3<br><b>R</b> = Real = Rational + Irrational<br><b>U / ξ</b> = Universal set - everything we dey talk about<br><b>∅ / {}</b> = Empty set - 0 element</p>
+<h3>1.5 Types of Sets</h3>
+<p><b>Finite:</b> Fit count. {1,2,3}<br><b>Infinite:</b> No end. Natural numbers.<br><b>Singleton:</b> 1 element. {5}<br><b>Empty:</b> 0 element. ∅<br><b>Equal:</b> Same elements. {1,2} = {2,1}<br><b>Equivalent:</b> Same number of elements. {1,2} equivalent {a,b} - both get 2.<br><b>Disjoint:</b> No common element. {1,2} and {3,4} disjoint.<br><b>Power Set:</b> Set of all subsets. If n(A) = n, number of subsets = 2^n. Example: A={1,2,3}, n=3, subsets=2^3=8. List: ∅, {1},{2},{3},{1,2},{1,3},{2,3},{1,2,3}.</p>
+<p><b>Rules you must sabi:</b> Every set ⊆ itself. ∅ ⊆ every set. ∅ is subset of all.</p>
+<h3>1.6 Operations - With Examples</h3>
+<p><b>Union A∪B:</b> In A OR B or both. Example: {1,2} ∪ {2,3} = {1,2,3} - no repeat 2.<br><b>Intersection A∩B:</b> In BOTH. {1,2} ∩ {2,3} = {2}<br><b>Difference A-B:</b> In A NOT in B. {1,2,3} - {2} = {1,3}. Note A-B ≠ B-A.<br><b>Complement A':</b> In U NOT in A. If U={1,2,3,4}, A={1,2}, A'={3,4}.<br><b>Cartesian A×B:</b> Ordered pairs (a,b). A={1,2}, B={3} → A×B = {(1,3),(2,3)}. Order matters: (1,2) ≠ (2,1).</p>
+<h3>1.7 Laws</h3>
+<p><b>De Morgan (Very Important):</b> (A∪B)' = A' ∩ B' , (A∩B)' = A' ∪ B'. How to remember: Flip ∪ to ∩, flip ' inside.<br><b>Distributive:</b> A ∩ (B∪C) = (A∩B) ∪ (A∩C)<br><b>Addition Rule:</b> n(A∪B) = n(A) + n(B) - n(A∩B). Why minus? Because intersection count twice, we must subtract one.<br>Example: n(A)=5, n(B)=3, n(A∩B)=2 → n(A∪B)=5+3-2=6.</p>
+<h3>1.8 Venn Diagram & Word Problems - Step by Step</h3>
+<p><b>Steps:</b> 1) Define sets. 2) Draw circles. 3) Fill INTERSECTION first. 4) Fill others. 5) Use Addition Rule.</p>
+<div class="box"><b>Solved Example:</b> In class of 30, 18 like Maths, 15 like English, 7 like both. How many like neither?<br>
+Let M=Maths, E=English. Both = M∩E =7. Only Maths =18-7=11. Only English=15-7=8. Like at least one =11+8+7=26. Neither =30-26=4. Answer 4.<br>
+If you fill intersection first, you no go double count. If you fill only first, you go make mistake.</div>
+<p><b>Second Example:</b> 50 students, 30 play football, 25 play basketball, 10 play both. How many play only football? Only football =30-10=20.</p>
+<div class="box3"><b>Common Mistakes:</b> Confuse ∈ and ⊆. Forget ∅ is subset of all. Forget to subtract intersection in Addition Rule. Forget &lt; vs ≤.</div>
+</div>
+
+<div class="card"><h2>CHAPTER 2: Real Number System - FULL</h2>
+<h3>2.1 Sets of Numbers</h3>
+<p><b>N Natural:</b> {1,2,3...} Counting.<br><b>Z Integer:</b> {...-2,-1,0,1,2...} Include negative and zero.<br><b>Q Rational:</b> Can write as p/q, q≠0. 1/2, -3/4, 0.333... (1/3), 2 (2/1).<br><b>Irrational:</b> Cannot write as p/q. √2, √3, π. Decimal no end, no repeat.<br><b>R Real:</b> Rational + Irrational. All numbers for number line.</p>
+<p>Number line: ... -3 -2 -1 0 1 2 3 ... Left smaller, Right bigger. -1 > -5 because -1 dey right.</p>
+<h3>2.2 Laws - Must Sabi</h3>
+<p><b>Commutative:</b> a+b = b+a, a×b = b×a. Order no matter for + and ×. Example 2+3=3+2.<br><b>Associative:</b> (a+b)+c = a+(b+c). How you group no matter.<br><b>Distributive:</b> a(b+c) = ab+ac. <b>Exam favourite.</b> Example 2(3+4)=2×3+2×4=14.<br><b>Identity:</b> a+0=a, a×1=a.<br><b>Inverse:</b> a+(-a)=0, a×1/a=1 (a≠0).</p>
+<h3>2.3 Intervals</h3>
+<p><b>[a,b] Closed:</b> Includes a and b. [2,5] = 2,3,4,5.<br><b>(a,b) Open:</b> Excludes a and b. (2,5) = 3,4 only.<br><b>[a,b) Half-open:</b> Includes a, excludes b. [2,5) = 2,3,4.<br><b>(a,b] Half-open:</b> Excludes a, includes b.</p>
+<h3>2.4 Absolute Value</h3>
+<p>|x| = Distance from 0. Always ≥0. |-5|=5, |5|=5, |0|=0, |3-8|=|-5|=5.<br>How to solve: If x≥0, |x|=x. If x&lt;0, |x|=-x. Example |-7| = -(-7)=7.</p>
+<h3>2.5 Surds</h3>
+<p>√9=3 rational. √2 irrational. Simplify: √12 = √(4×3)=2√3. √18=3√2.<br>Exam tip: If they ask which is irrational, look for √2, √3, π. 0.333... na rational (1/3).</p>
+</div>
+
+<div class="card"><h2>CHAPTER 3: Functions - FULL</h2>
+<h3>3.1 What is Function?</h3>
+<p>Function f: X→Y. Each x in Domain get EXACTLY ONE y in Range. If one x get two y, no be function. Like each student get one matric number. One student cannot get two matric numbers.</p>
+<p><b>Domain</b> = All possible x you fit put. <b>Range</b> = All y wey come out.<br>Example: f(x)=2x+1. f(2)=2×2+1=5. f(0)=1. f(-1)=-1. Domain = All real. Range = All real.</p>
+<p><b>Vertical Line Test:</b> Draw vertical line for graph. If e cut graph more than once, no be function.</p>
+<h3>3.2 Types</h3>
+<p><b>One-to-One (Injective):</b> Different x → Different y. No two x share same y. Example f(x)=2x+1 na one-to-one.<br><b>Onto (Surjective):</b> Every y get at least one x. Range = Codomain.<br><b>Bijective:</b> One-to-one + Onto. E get inverse.</p>
+<h3>3.3 Composite & Inverse</h3>
+<p><b>Composite f(g(x)):</b> Do g first, then f. Example: f(x)=x+1, g(x)=2x. f(g(2)) = f(4)=5. g(f(2))=g(3)=6. Order matters, f(g) ≠ g(f).</p>
+<p><b>Inverse f⁻¹:</b> Swaps x and y. To find: Write y=f(x), swap x and y, solve for y.<br>Example: y=x+3 → swap: x=y+3 → y=x-3. So f⁻¹(x)=x-3. Check: f(2)=5, f⁻¹(5)=2. E undo am.</p>
+<p>More: f(x)=2x → f⁻¹(x)=x/2. f(x)=x² (x≥0) → f⁻¹(x)=√x.</p>
+<h3>3.4 Graphs</h3>
+<p>Linear f(x)=mx+c = Straight line. m=slope, c=intercept.<br>Quadratic f(x)=x² = U-shape parabola. Vertex at (0,0).<br>f(x)=1/x = Hyperbola. Domain x≠0 because you cannot divide by 0.</p>
+<div class="box"><b>Exam Tip:</b> For domain of 1/(x-2), set denominator ≠0 → x≠2. For √(x-1), set inside ≥0 → x≥1.</div>
+</div>
+
+<div class="card"><h2>CHAPTER 4: Polynomials - FULL</h2>
+<h3>4.1 Definition</h3>
+<p>Polynomial: P(x)=aₙxⁿ + ... + a₁x + a₀, aₙ≠0.<br><b>Degree</b> = Highest power. 3x²+2x+1 degree=2. 5x³ degree=3. 7 degree=0 (constant).<br><b>Leading Coefficient</b> = Coefficient of highest power. For 3x²+..., leading=3.<br><b>Constant Term</b> = a₀. For 2x+5, constant=5.</p>
+<h3>4.2 Operations</h3>
+<p>Add/Subtract: Collect like terms. (2x²+3x)+(x²-2x)=3x²+x.<br>Multiply: Expand. (x+2)(x+3)=x²+3x+2x+6=x²+5x+6.</p>
+<h3>4.3 Factor & Remainder Theorem - The Two Theorems Wey Exam Love</h3>
+<p><b>Factor Theorem:</b> If P(a)=0, then (x-a) is a FACTOR.<br>Example: P(x)=x²-4. P(2)=4-4=0 → (x-2) factor. P(-2)=0 → (x+2) factor. So P=(x-2)(x+2).</p>
+<p><b>Remainder Theorem:</b> When you divide P(x) by (x-a), remainder = P(a).<br>Example: P(x)=x²+1 divided by (x-1), remainder = P(1)=1+1=2. No need long division.</p>
+<p><b>Solving:</b> Factor then set each =0. x²-5x+6=(x-2)(x-3)=0 → x=2 or 3.</p>
+<div class="box2"><b>Worked Example:</b> Show (x-1) is factor of x²-3x+2. P(1)=1-3+2=0 → Yes, factor. Factorise: (x-1)(x-2).</div>
+</div>
+
+<div class="card"><h2>CHAPTER 5: Binomial Expansion - FULL</h2>
+<h3>5.1 Formula</h3>
+<p>(a+b)ⁿ = Σ C(n,r) aⁿ⁻ʳ bʳ, r=0 to n.<br>C(n,r) = n! / [r!(n-r)!]. n! = n×(n-1)×...×1. 0!=1.<br>Example: C(5,2)=5!/(2!3!) = (5×4)/(2×1)=10. C(4,2)=6. C(n,0)=1, C(n,n)=1.</p>
+<h3>5.2 Pascal Triangle</h3>
+<p>n=0: 1<br>n=1: 1 1<br>n=2: 1 2 1<br>n=3: 1 3 3 1<br>n=4: 1 4 6 4 1<br>How to get next row: Add two numbers above. Example 1+3=4 for next row.<br>Coefficients for (a+b)ⁿ come from Pascal row n.</p>
+<h3>5.3 Expansions You Must Memorise</h3>
+<p>(a+b)² = a²+2ab+b²<br>(a-b)² = a²-2ab+b²<br>(a+b)³ = a³+3a²b+3ab²+b³<br>(a-b)³ = a³-3a²b+3ab²-b³<br>(1+x)² = 1+2x+x²<br>(1+x)³ = 1+3x+3x²+x³</p>
+<p>Number of terms in (a+b)ⁿ = n+1. (a+b)⁴ has 5 terms.<br>General Term: T(r+1) = C(n,r) aⁿ⁻ʳ bʳ.</p>
+<div class="box"><b>Worked Example:</b> Find coefficient of x² in (1+x)³. Pascal row n=3: 1,3,3,1. Terms: 1 +3x+3x²+1x³. Coefficient of x² =3.</div>
+</div>
+
+<div class="card"><h2>CHAPTER 6: Quadratic Equations - FULL</h2>
+<h3>6.1 Form</h3>
+<p>ax²+bx+c=0, a≠0. Degree 2, graph na U-shape (parabola). If a>0, U up. If a&lt;0, U down.</p>
+<h3>6.2 Methods</h3>
+<p><b>1) Factorisation:</b> x²-5x+6=(x-2)(x-3)=0 → x=2,3. Fastest if e factor.<br><b>2) Completing Square:</b> Make perfect square.<br><b>3) Formula (Works Always):</b> x = [-b ± √(b²-4ac)] / 2a<br>Example: x²-5x+6=0, a=1,b=-5,c=6. x=[5 ± √(25-24)]/2 = [5±1]/2 = 3 or 2.</p>
+<h3>6.3 Discriminant D = b²-4ac</h3>
+<table><tr><th>D</th><th>Meaning</th><th>Graph</th></tr><tr><td>D&gt;0</td><td>Two different real roots</td><td>Cut x-axis twice</td></tr><tr><td>D=0</td><td>One repeated root</td><td>Touch once</td></tr><tr><td>D&lt;0</td><td>No real roots</td><td>No cut</td></tr></table>
+<h3>6.4 Sum & Product</h3>
+<p>Sum of roots = -b/a, Product = c/a.<br>Example: x²-5x+6=0, Sum=5, Product=6, roots 2 and 3 (2+3=5, 2×3=6). You fit use this to check answer.<br><b>Forming Equation:</b> If roots are α, β: x² - (α+β)x + αβ =0. Example roots 2,4 → x²-6x+8=0.</p>
+</div>
+
+<div class="card"><h2>CHAPTER 7: Inequalities - FULL</h2>
+<h3>7.1 Basics</h3>
+<p>Inequality: &lt; less than, &gt; greater than, ≤ less or equal, ≥ greater or equal.<br>Solve like equation BUT:</p>
+<div class="box"><b>GOLDEN RULE:</b> If you MULTIPLY or DIVIDE by NEGATIVE, FLIP the sign! Example: -x &gt;4 → divide by -1 → x &lt; -4 (flipped). 2x&gt;6 → x&gt;3 (no flip, positive). This na where 80% fail exam.</div>
+<h3>7.2 Types</h3>
+<p><b>Linear:</b> 3x-1&lt;8 → 3x&lt;9 → x&lt;3.<br><b>Double:</b> 2&lt;x&lt;5 = x between 2 and 5.<br><b>Absolute:</b> |x|&lt;a → -a &lt; x &lt; a. Example |x|&lt;2 → -2&lt;x&lt;2.<br>|x|&gt;a → x&lt;-a OR x&gt;a. Example |x|&gt;3 → x&lt;-3 or x&gt;3.<br>|x|≤1 → -1≤x≤1.</p>
+<h3>7.3 Number Line</h3>
+<p>&lt; or &gt; = Open dot (o) - not include. ≤ or ≥ = Closed dot (●) - include.<br>Arrow right = greater, Left = smaller.<br>Example: x≥5: Closed dot at 5, arrow to right.</p>
+<p><b>Worked Example:</b> Solve 2x+1 ≥7. 2x≥6 → x≥3. Number line: Closed dot at 3, arrow right.</p>
+</div>
+<button class="btn" onclick="window.location.href='index.html'">← Back to IPE Hub</button>
+</div></body></html>
